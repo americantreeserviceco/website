@@ -45,6 +45,10 @@ The generated site is written to `_site/`. New blog posts belong in `_posts/` an
 
 The site ships plain CSS. PostCSS only configures the declared Autoprefixer plugin; Tailwind compilation, import expansion, and minification are not part of the Jekyll build.
 
+### Apache configuration
+
+`.htaccess.txt` is an inactive Apache configuration reference. GitHub Pages does not process Apache `.htaccess` rules; for an Apache-hosted deployment, install the rules as `.htaccess` in that deployment's document root.
+
 ## Legacy URL Redirects
 
 Add old-to-new path pairs to `redirects.json`, then run:
